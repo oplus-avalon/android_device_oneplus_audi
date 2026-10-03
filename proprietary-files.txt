@@ -1776,6 +1776,7 @@ odm/lib64/libui.so:vendor/lib64/libui-stock.so;FIX_SONAME
 vendor/lib64/sensors.qsh.so
 
 # Sensors configs
+my_product/etc/fusionlight_profile/screen_diff/oplus_fusion_light_args_2.xml:odm/etc/fusionlight_profile/screen_diff/oplus_fusion_light_args_2.xml
 odm/etc/sensor/config/audi_qrd_ois_system.json
 odm/etc/sensor/config/json_list
 odm/etc/sensor/config/lux_aod.json
