@@ -31,6 +31,7 @@ PRODUCT_PACKAGES += \
     android.hardware.weaver-service.nxp
 
 # Fingerprint
+$(call soong_config_set_bool,qtidisplay,legacy_cwb_config,true)
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 
 # LiveDisplay
